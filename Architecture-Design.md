@@ -7,3 +7,7 @@ Use Case 4: As a user I want to view my attended events, so that I can recall my
 
 
 ![image](https://github.com/marisikharulidze/Hobbysky/assets/61046106/c124959f-c284-4219-a223-a80c61afcb60)
+
+ 
+## Class Diagram
+![image](https://github.com/marisikharulidze/Hobbysky/assets/61046106/10947047-edc5-4032-9271-cae1c1d90904)
